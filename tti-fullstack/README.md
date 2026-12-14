@@ -61,5 +61,3 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-## License
-MIT
